@@ -1947,10 +1947,7 @@ function boot() {
     save();
   }
   render();
-  // 注册 service worker（可选离线）
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
-  }
+  // 单文件版：离线能力由浏览器 HTTP 缓存提供，无需 service worker
 }
 boot();
 
