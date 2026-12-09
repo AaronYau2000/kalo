@@ -1,0 +1,14 @@
+{
+  "name": "卡路里日记",
+  "short_name": "卡路里",
+  "description": "记录饮食与运动热量，根据身体数据给出每日减脂建议",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
